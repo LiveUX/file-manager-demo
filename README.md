@@ -2,7 +2,7 @@
 
 Four complete, ready-to-run Symfony showcase applications demonstrating **LiveUX FileManagerBundle** across **Symfony 6.4 LTS**, **Symfony 7.4 LTS**, and **Symfony 8.1** with both **AssetMapper** and **Webpack Encore**.
 
-- **Main Bundle Repository:** [LiveUX/file-manager-bundle](https://github.com/LiveUX/FileManagerBundle)
+- **Main Bundle Repository:** [LiveUX/FileManagerBundle](https://github.com/LiveUX/FileManagerBundle)
 - **Full 14-Chapter HD Video Walkthrough:** [Watch on YouTube](https://www.youtube.com/watch?v=H2CAf0RiDd8)
 - **License:** MIT
 
